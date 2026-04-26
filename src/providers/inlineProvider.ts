@@ -1,5 +1,5 @@
 import * as vscode from 'vscode';
-import { sendToAgent } from './api';
+import { sendToAgent } from '../api/agent';
 
 let timeout: NodeJS.Timeout;
 

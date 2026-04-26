@@ -1,24 +1,34 @@
 {
-  "name": "ai-agent",
+  "$schema": "https://json.schemastore.org/vscode-extension",
+  "name": "doit",
   "displayName": "doit",
   "description": "AI coding agent",
   "version": "0.0.1",
   "engines": {
-    "vscode": "^1.110.0"
+    "vscode": "^1.80.0"
   },
   "categories": [
     "Other"
   ],
-  "activationEvents": [],
   "main": "./dist/extension.js",
+  "activationEvents": [
+    "*"
+  ],
   "contributes": {
     "commands": [
       {
-        "command": "ai-agent.helloWorld",
-        "title": "Hello World"
+        "command": "doit",
+        "title": "Doit AI Chat Panel",
+        "category": "Doit"
       }
     ]
   },
+  "keybindings": [
+    {
+      "command": "doit",
+      "key": "ctrl+alt+d"
+    }
+  ],
   "scripts": {
     "vscode:prepublish": "npm run package",
     "compile": "npm run check-types && npm run lint && node esbuild.js",
